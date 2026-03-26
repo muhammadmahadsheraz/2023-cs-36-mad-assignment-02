@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#f5f5f5">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Edit Contact Details"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#1976d2"
+        android:layout_marginBottom="20dp" />
+
+    <EditText
+        android:id="@+id/etEditName"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Contact Name"
+        android:inputType="textPersonName"
+        android:layout_marginBottom="12dp"
+        android:padding="12dp"
+        android:background="@drawable/edit_text_bg"
+        android:textColor="#333333" />
+
+    <EditText
+        android:id="@+id/etEditPhone"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Phone Number"
+        android:inputType="phone"
+        android:maxLength="11"
+        android:layout_marginBottom="12dp"
+        android:padding="12dp"
+        android:background="@drawable/edit_text_bg"
+        android:textColor="#333333" />
+
+    <EditText
+        android:id="@+id/etEditImage"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Profile Image (Optional)"
+        android:inputType="text"
+        android:layout_marginBottom="12dp"
+        android:padding="12dp"
+        android:background="@drawable/edit_text_bg"
+        android:textColor="#333333" />
+
+</LinearLayout>
